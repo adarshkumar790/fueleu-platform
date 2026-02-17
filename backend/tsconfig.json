@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    /* Language + Environment */
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "types": ["node"],
+
+    /* Modules */
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    /* Paths */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Interop */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* Strictness */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Build */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Dev Compatibility */
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+
+    /* Performance */
+    "skipLibCheck": true,
+
+    /* IMPORTANT — fixes your error */
+    "verbatimModuleSyntax": false
+  },
+
+  "include": ["src", "server"],
+  "exclude": ["node_modules", "dist", "tests"]
+}
